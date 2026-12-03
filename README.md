@@ -15,8 +15,13 @@
 - `app/src/main/res/values/strings.xml` — назва застосунку
 - `app/build.gradle.kts` — налаштування модуля
 
+## Ілюстрації (демонстраційні макети)
+Це схематичні зображення інтерфейсу, не фактичні скриншоти Android Studio чи емулятора.
+
+![Android Studio structure mockup](docs/illustrations/android-studio-mockup.svg)
+![Emulator screen mockup](docs/illustrations/emulator-mockup.svg)
+
+Для підтвердження реального запуску необхідно відкрити проєкт в Android Studio, дочекатися Gradle Sync, запустити емулятор/пристрій і зробити власні скриншоти.
+
 ## Запуск
 Відкрийте проєкт в Android Studio, дочекайтеся Gradle Sync та запустіть застосунок на емуляторі або фізичному пристрої.
-
-## Ілюстрації
-Зображення в каталозі `docs/illustrations` — демонстраційні макети інтерфейсу та структури, а не фактичні скриншоти з Android Studio або емулятора.
